@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');
+const {classify,examples}=require('./app.js');
+['Reservation','Price question','Complaint','Catering / event'].forEach((kind,i)=>assert.equal(classify(examples[i].name,examples[i].message,examples[i].channel).kind,kind));
+const safety=classify('A','Severe peanut allergy, need a table','Email');
+assert.equal(safety.kind,'Safety / allergy');
+assert.equal(safety.priority,'High');
+assert.match(safety.follow,/No automated/);
+assert.equal(classify('A','urgent table tonight','Email').priority,'Time-sensitive');
+assert.equal(classify('A','hello there','Email').kind,'General inquiry');
+console.log('All tests passed');
