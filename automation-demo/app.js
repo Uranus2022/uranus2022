@@ -7,7 +7,7 @@ const examples=[
 const phases=[['Capture','Log message and channel'],['Classify','Identify intent and urgency'],['Draft','Prepare a reply'],['Route','Prepare the next step for human approval']];
 function classify(name,message,channel){
  const m=message.trim().toLowerCase(),n=name.trim()||'there';
- const safety=/\b(allerg\w*|anaphyl\w*|epipen|choking|poison\w*|unsafe|injur\w*|medical emergency|severe reaction|nut allergy|peanut|911|ambulance|heart attack|bleeding|unconscious|collapsed|fire|police|emergency|suicid\w*|self-harm|threat\w*|sue|lawyer|legal action|discriminat\w*|harass\w*|pregnan\w*|diabet\w*|credit card|card number|payment details)\b/.test(m);
+ const safety=/\b(allerg\w*|anaphyl\w*|epipen|choking|poison\w*|unsafe|injur\w*|medical emergency|severe reaction|nut allergy|peanut|911|ambulance|heart attack|stroke|cannot breathe|can['’]t breathe|can not breathe|difficulty breathing|trouble breathing|shortness of breath|not breathing|smoke|bleeding|unconscious|collapsed|fire|police|emergency|suicid\w*|self-harm|threat\w*|sue|lawyer|legal action|discriminat\w*|harass\w*|pregnan\w*|diabet\w*|credit card|card number|payment details)\b/.test(m);
  const complaint=/\b(complaint|disappoint\w*|unhappy|refund|cold food|food arrived cold|manager|terrible|rude|wrong order|waited)\b/.test(m);
  const catering=/\b(cater\w*|office lunch|event|corporate|group of [2-9]\d)\b/.test(m);
  const booking=/\b(book\w*|reserv\w*|table|appointment|availability|available|slot)\b/.test(m);
