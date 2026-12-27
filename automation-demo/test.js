@@ -25,4 +25,5 @@ assert.equal(classify('A','I will sue you, my lawyer will contact you','Email').
 assert.match(html,/rule-based, browser-only simulation/);
 assert.match(html,/Human approval required/);
 assert.match(html,/Worked example/);
+for(const phrase of ['I cannot breathe after eating','I can’t breathe','There is smoke in the kitchen','He may be having a stroke']){const r=classify('Test',phrase,'Email');assert.equal(r.kind,'Safety / allergy',phrase);assert.equal(r.priority,'High');assert.match(r.follow,/No automated/)}
 console.log('All tests passed');
