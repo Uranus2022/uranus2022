@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Ora Studio simplified O mark">
+  <defs>
+    <linearGradient id="platinum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f4f6"/>
+      <stop offset=".45" stop-color="#a9aab2"/>
+      <stop offset=".72" stop-color="#e8e8ec"/>
+      <stop offset="1" stop-color="#77787f"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="60" cy="60" rx="33" ry="43" fill="none" stroke="url(#platinum)" stroke-width="10"/>
+  <path d="M4 82 C38 96 76 30 116 42" fill="none" stroke="url(#platinum)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M72 46 L75 57 L86 60 L75 63 L72 74 L69 63 L58 60 L69 57 Z" fill="#f7f7f9"/>
+</svg>
